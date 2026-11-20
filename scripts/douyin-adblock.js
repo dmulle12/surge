@@ -17,9 +17,9 @@
  */
 
 const RULES = [
+  { match: "/follow/feed/", list: "data", pick: "aweme" }, // 关注信息流
   { match: "/feed/", list: "aweme_list" },            // 推荐信息流
   { match: "/aweme/post/", list: "aweme_list" },      // 作品列表
-  { match: "/follow/feed/", list: "data", pick: "aweme" }, // 关注信息流
   { match: "/nearby/feed/", list: "aweme_list" },     // 同城
   { match: "/search/item/", list: "aweme_list" },     // 视频搜索
   { match: "/hot/search/video/", list: "aweme_list" },// 热搜视频
